@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fullscreen Example</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+        #fullscreen-target {
+            width: 300px;
+            height: 200px;
+            background-color: lightblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            border: 2px solid blue;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="fullscreen-target">
+        This is the target element.
+    </div>
+    <button id="fullscreen-toggle-button">Toggle Fullscreen</button>
+
+    <script src="fullscreen.js"></script>
+   
+    <iframe id="game" title="Drift Hunters" src="https://www.hoodamath.com/mobile/games/drift-hunters/game.html?nocheckorient=1" scrolling="no" allow="fullscreen" style="width:800px;height:500px;margin:0;border:0;padding:0;">a</iframe>
+</body>
+</html>
